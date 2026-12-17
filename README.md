@@ -2,11 +2,11 @@
 
 <img src="assets/hero.svg" width="100%" alt="Md Taibur Rahaman — AI, Full-Stack & Product Engineer"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-taibur.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://taibur.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-taiburrahaman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taiburrahaman/)
-[![GitHub](https://img.shields.io/badge/GitHub-Taibur--Rahaman-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Taibur-Rahaman)
+**AI, Full-Stack & Product Engineer** · Dhaka, Bangladesh
 
-<img src="https://komarev.com/ghpvc/?username=Taibur-Rahaman&label=Profile%20views&color=8b5cf6&style=flat-square" alt="Profile views"/>
+I build full-stack solutions that solve real-world problems.
+
+[GitHub](https://github.com/Taibur-Rahaman) · [Portfolio](https://taibur.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/taiburrahaman/)
 
 </div>
 
@@ -14,48 +14,21 @@
 
 ## Identity, with signal
 
-| I build full-stack solutions that solve real-world problems.<br>**Focus:** `AI / RAG` · `Laravel` · `Next.js` · `WooCommerce`<br>Co-Founder of **Omix Solutions** & **DokanXpress** — product, engineering and deployment under one roof. | `LIVE SIGNAL`<br>**35** repos &nbsp; **960** commits last year<br>**1,336** contributions &nbsp; **15-day** streak<br>**86** pull requests &nbsp; **8** stars |
+| I build full-stack solutions that solve real-world problems.<br>**Focus:** `AI / RAG` · `Laravel` · `Next.js` · `WooCommerce`<br>Co-Founder of **Omix Solutions** & **DokanXpress**. Thoughtful collaboration, ambitious products, and useful systems. | `LIVE SIGNAL`<br>**35** repos &nbsp; **960** commits<br>**1,336** contributions &nbsp; **86** PRs |
 |---|---|
 
 ✦ ───────────────────────────── ✦
 
 ## What moves the work
 
-<img src="assets/highlights.svg" width="100%" alt="Highlights — AI/RAG focus, Tickabo now shipping, 1,336 contributions"/>
+<img src="assets/highlights.svg" width="100%" alt="Highlights"/>
+
+Positioning is useful when the proof is close behind it.
 
 - 🔭 Currently building **AI products, ticketing & creator platforms**, and WooCommerce tooling for the Bangladesh market
 - 🌱 Deep into **AI agents, RAG systems**, and agent-to-WordPress automation
 - 🤖 University work in **assistive communication, IoT, and defense-oriented robotics** — hexapod robots, hand-signal translation
 - 💼 Since 2020: web development, WooCommerce, digital campaigns and client product delivery through **Omix Solutions**
-- ⚡ I run my projects like a software company — product, engineering, QA and deployment under one roof
-
-✦ ───────────────────────────── ✦
-
-## Built, shipped, shared
-
-<div align="center">
-
-<a href="https://github.com/Taibur-Rahaman/Tickabo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Taibur-Rahaman&repo=Tickabo&theme=tokyonight&hide_border=true" alt="Tickabo"/></a>
-<a href="https://github.com/Taibur-Rahaman/Agent2Wp-AI-WordPress-Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Taibur-Rahaman&repo=Agent2Wp-AI-WordPress-Agent&theme=tokyonight&hide_border=true" alt="Agent2Wp"/></a>
-
-<a href="https://github.com/Taibur-Rahaman/Reply-Pilot-Ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Taibur-Rahaman&repo=Reply-Pilot-Ai&theme=tokyonight&hide_border=true" alt="ReplyPilot AI"/></a>
-<a href="https://github.com/Taibur-Rahaman/Prodexa-AI---Product-Recommendation-Engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Taibur-Rahaman&repo=Prodexa-AI---Product-Recommendation-Engine&theme=tokyonight&hide_border=true" alt="Prodexa AI"/></a>
-
-<a href="https://github.com/Taibur-Rahaman/BlockMed--Blockchain-Prescription-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Taibur-Rahaman&repo=BlockMed--Blockchain-Prescription-System&theme=tokyonight&hide_border=true" alt="BlockMed"/></a>
-<a href="https://github.com/Taibur-Rahaman/BeePay--WooCommerce-Bangladesh-Payment-Gateway"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Taibur-Rahaman&repo=BeePay--WooCommerce-Bangladesh-Payment-Gateway&theme=tokyonight&hide_border=true" alt="BeePay"/></a>
-
-</div>
-
-| Project | What it is |
-|---|---|
-| 🎟️ [**Tickabo**](https://github.com/Taibur-Rahaman/Tickabo) | Event ticketing platform — QR entry, offline first-scan-wins gate scanning, organizer/staff roles, PayStation payments *(Laravel · PWA)* |
-| 🛡️ [**Agent2Wp**](https://github.com/Taibur-Rahaman/Agent2Wp-AI-WordPress-Agent) | Security engine for WordPress AI abilities — fail-closed risk classification, permission gating, audit logging, MCP/REST controls *(PHP · MCP)* |
-| 🤖 [**ReplyPilot AI**](https://github.com/Taibur-Rahaman/Reply-Pilot-Ai) | Bangla-first AI employee platform — RAG, pgvector, CRM, shared memory, controlled sales automation *(Next.js · PostgreSQL)* |
-| 🛒 [**Prodexa AI**](https://github.com/Taibur-Rahaman/Prodexa-AI---Product-Recommendation-Engine) | AI product discovery & recommendation engine for WooCommerce stores *(PHP · AI)* |
-| ⛓️ [**BlockMed / RxGuard**](https://github.com/Taibur-Rahaman/BlockMed--Blockchain-Prescription-System) | Prescription verification & anti-counterfeit medicine tracking with smart contracts + QR *(Solidity · React)* |
-| 💳 [**BeePay**](https://github.com/Taibur-Rahaman/BeePay--WooCommerce-Bangladesh-Payment-Gateway) | WooCommerce payment gateway for Bangladesh local payment methods *(PHP · WooCommerce)* |
-| 🦷 [**BaigDentPro**](https://github.com/Taibur-Rahaman/BaigDentPro-Dental-Clinic-System) | Dental practice management — clinic, doctor, patient, store, subscriptions *(TypeScript · Supabase)* |
-| 🧠 [**MRI Brain Tumor Detection**](https://github.com/Taibur-Rahaman/MRI-Based-Brain-Tumor-Detection) | Brain-tumor detection & segmentation from MRI data *(Python · PyTorch · MONAI)* |
 
 ✦ ───────────────────────────── ✦
 
@@ -79,6 +52,21 @@ TypeScript · PHP · JavaScript · Python — chosen for the work, not the trend
 
 ✦ ───────────────────────────── ✦
 
+## Built, shipped, shared
+
+<img src="assets/constellation.svg" width="100%" alt="Project constellation"/>
+
+<img src="assets/timeline.svg" width="100%" alt="Launch timeline"/>
+
+- 🎟️ [**Tickabo**](https://github.com/Taibur-Rahaman/Tickabo) Event ticketing platform — QR entry, offline first-scan-wins gate scanning, PayStation payments. Laravel · PWA
+- 🛡️ [**Agent2Wp**](https://github.com/Taibur-Rahaman/Agent2Wp-AI-WordPress-Agent) Security engine for WordPress AI abilities — fail-closed risk classification, permission gating, audit logging. PHP · MCP
+- 🤖 [**ReplyPilot AI**](https://github.com/Taibur-Rahaman/Reply-Pilot-Ai) Bangla-first AI employee platform — RAG, pgvector, CRM, shared memory. Next.js · PostgreSQL
+- 🛒 [**Prodexa AI**](https://github.com/Taibur-Rahaman/Prodexa-AI---Product-Recommendation-Engine) AI product discovery & recommendation engine for WooCommerce. PHP · AI
+- ⛓️ [**BlockMed / RxGuard**](https://github.com/Taibur-Rahaman/BlockMed--Blockchain-Prescription-System) Prescription verification & anti-counterfeit medicine tracking. Solidity · React
+- 💳 [**BeePay**](https://github.com/Taibur-Rahaman/BeePay--WooCommerce-Bangladesh-Payment-Gateway) WooCommerce payment gateway for Bangladesh local methods. PHP · WooCommerce
+
+✦ ───────────────────────────── ✦
+
 ## Momentum, made visible
 
 <div align="center">
@@ -86,7 +74,17 @@ TypeScript · PHP · JavaScript · Python — chosen for the work, not the trend
 <img src="https://github-readme-stats.vercel.app/api?username=Taibur-Rahaman&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taibur-Rahaman&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
 
-<img src="https://streak-stats.demolab.com/?user=Taibur-Rahaman&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</div>
+
+✦ ───────────────────────────── ✦
+
+## The trail behind the work
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=Taibur-Rahaman&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+
+15 day current streak · 1,336 total contributions
 
 </div>
 
@@ -98,12 +96,12 @@ TypeScript · PHP · JavaScript · Python — chosen for the work, not the trend
 
 ## Make something worth noticing
 
-Open to collaboration on **AI products, SaaS, WooCommerce tooling** and interesting engineering problems.
+I like working with people who care about craft, context, and shipping the useful version.
 
 [![Portfolio](https://img.shields.io/badge/🌐_taibur.vercel.app-000000?style=for-the-badge)](https://taibur.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/taiburrahaman/)
 
-<sub>Building products with a business mindset — from Dhaka, Bangladesh 🇧🇩</sub>
+Md Taibur Rahaman · Dhaka, Bangladesh 🇧🇩
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
