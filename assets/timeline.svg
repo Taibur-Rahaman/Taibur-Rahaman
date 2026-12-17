@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<style>.ty{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:800;fill:#f1f5f9}
+.tl{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;fill:#cbd5e1}</style></defs>
+<rect width="1200" height="210" rx="20" fill="#070b24"/>
+<line x1="70" y1="86" x2="1130" y2="86" stroke="url(#lg)" stroke-width="4" stroke-linecap="round"/>
+<circle r="7" fill="#f472b6"><animateMotion dur="7s" repeatCount="indefinite" path="M70 86 L1130 86"/></circle>
+<circle cx="130" cy="86" r="11" fill="#0b1030" stroke="#2dd4bf" stroke-width="3"/>
+<circle cx="130" cy="86" r="4" fill="#2dd4bf"><animate attributeName="r" values="3;6;3" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="130" y="56" text-anchor="middle" class="ty">2020</text><text x="130" y="150" text-anchor="middle" class="tl">Omix Solutions</text><text x="130" y="172" text-anchor="middle" class="tl">&amp; DokanXpress</text><circle cx="365" cy="86" r="11" fill="#0b1030" stroke="#2dd4bf" stroke-width="3"/>
+<circle cx="365" cy="86" r="4" fill="#2dd4bf"><animate attributeName="r" values="3;6;3" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text x="365" y="56" text-anchor="middle" class="ty">2024</text><text x="365" y="150" text-anchor="middle" class="tl">NSU ACM</text><text x="365" y="172" text-anchor="middle" class="tl">Student Chapter</text><circle cx="600" cy="86" r="11" fill="#0b1030" stroke="#2dd4bf" stroke-width="3"/>
+<circle cx="600" cy="86" r="4" fill="#2dd4bf"><animate attributeName="r" values="3;6;3" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text x="600" y="56" text-anchor="middle" class="ty">2025</text><text x="600" y="150" text-anchor="middle" class="tl">BlockMed · CRM</text><text x="600" y="172" text-anchor="middle" class="tl">MRI Tumor AI</text><circle cx="835" cy="86" r="11" fill="#0b1030" stroke="#2dd4bf" stroke-width="3"/>
+<circle cx="835" cy="86" r="4" fill="#2dd4bf"><animate attributeName="r" values="3;6;3" dur="2.4s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+<text x="835" y="56" text-anchor="middle" class="ty">2026</text><text x="835" y="150" text-anchor="middle" class="tl">Tickabo · Agent2Wp</text><text x="835" y="172" text-anchor="middle" class="tl">ReplyPilot AI</text><circle cx="1070" cy="86" r="11" fill="#0b1030" stroke="#2dd4bf" stroke-width="3"/>
+<circle cx="1070" cy="86" r="4" fill="#2dd4bf"><animate attributeName="r" values="3;6;3" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+<text x="1070" y="56" text-anchor="middle" class="ty">Now</text><text x="1070" y="150" text-anchor="middle" class="tl">AI products &amp;</text><text x="1070" y="172" text-anchor="middle" class="tl">creator platforms</text></svg>
