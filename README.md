@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Md%20Taibur%20Rahaman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%C2%B7%20Full-Stack%20%C2%B7%20Product%20Engineer&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://taibur.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=I+build+full-stack+solutions+that+solve+real-world+problems;Co-Founder+%40+Omix+Solutions+%26+DokanXpress;AI+%2F+NLP+%C2%B7+SaaS+%C2%B7+WooCommerce+%C2%B7+IoT+%26+Robotics;Turning+ideas+into+usable+systems+%E2%80%94+product+to+deployment" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=I+build+solutions+to+real-world+problems;Co-Founder+%40+Omix+Solutions+%26+DokanXpress;AI+%2F+NLP+%C2%B7+SaaS+%C2%B7+WooCommerce+%C2%B7+IoT;From+idea+to+deployment+%E2%80%94+product+included" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -97,12 +97,11 @@ motto: "Turning an idea into a usable system — product, engineering and deploy
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Taibur-Rahaman&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Taibur-Rahaman&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taibur-Rahaman&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
 
 <img src="https://streak-stats.demolab.com/?user=Taibur-Rahaman&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Taibur-Rahaman&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="95%"/>
 
 </div>
 
