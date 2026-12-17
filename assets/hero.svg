@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Md Taibur Rahaman">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#050816"/><stop offset="0.5" stop-color="#0b1030"/><stop offset="1" stop-color="#160a2e"/>
+<stop offset="0" stop-color="#050816"/><stop offset="0.5" stop-color="#071826"/><stop offset="1" stop-color="#06202b"/>
 </linearGradient>
 <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#67e8f9"/><stop offset="0.45" stop-color="#a78bfa"/><stop offset="0.8" stop-color="#f472b6"/><stop offset="1" stop-color="#fbbf24"/>
+<stop offset="0" stop-color="#7dd3fc"/><stop offset="0.45" stop-color="#2dd4bf"/><stop offset="0.8" stop-color="#fbbf24"/><stop offset="1" stop-color="#fbbf24"/>
 <animate attributeName="x1" values="0;0.35;0" dur="7s" repeatCount="indefinite"/>
 <animate attributeName="x2" values="1;1.35;1" dur="7s" repeatCount="indefinite"/>
 </linearGradient>
 <radialGradient id="glow1"><stop offset="0" stop-color="#14b8a6" stop-opacity="0.55"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
-<radialGradient id="glow2"><stop offset="0" stop-color="#d946ef" stop-opacity="0.45"/><stop offset="1" stop-color="#d946ef" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.45"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
 <radialGradient id="glow3"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.5"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
 <style>
 .ascii{font-family:'Courier New',monospace;font-size:11px;letter-spacing:1.5px}
@@ -39,16 +39,16 @@
 <rect x="36" y="54" width="388" height="26" fill="#2dd4bf" opacity="0.08">
 <animate attributeName="y" values="54;440;54" dur="6s" repeatCount="indefinite"/></rect>
 <text x="470" y="118" class="label">✦ WOW PROFILE · DHAKA, BANGLADESH · LIVE</text>
-<text x="478" y="206" class="name" fill="#312e81">Md Taibur Rahaman</text><text x="476" y="204" class="name" fill="#4c1d95">Md Taibur Rahaman</text><text x="474" y="202" class="name" fill="#7c3aed">Md Taibur Rahaman</text><text x="472" y="200" class="name" fill="#c026d3">Md Taibur Rahaman</text><text x="470" y="198" class="name" fill="#0ea5e9">Md Taibur Rahaman</text>
+<text x="478" y="206" class="name" fill="#082f2e">Md Taibur Rahaman</text><text x="476" y="204" class="name" fill="#134e4a">Md Taibur Rahaman</text><text x="474" y="202" class="name" fill="#0e7490">Md Taibur Rahaman</text><text x="472" y="200" class="name" fill="#b45309">Md Taibur Rahaman</text><text x="470" y="198" class="name" fill="#0ea5e9">Md Taibur Rahaman</text>
 <text x="468" y="196" class="name" fill="url(#nameGrad)">Md Taibur Rahaman</text>
 <rect x="470" y="222" width="640" height="4" rx="2" fill="url(#nameGrad)">
 <animate attributeName="width" values="0;640" dur="1.4s" begin="0.3s" fill="freeze"/></rect>
-<text x="470" y="300" class="role" opacity="1">AI, Full-Stack &amp; Product Engineer<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="12.8s" begin="0.0s" repeatCount="indefinite"/></text><text x="470" y="300" class="role" opacity="0">Co-Founder @ Omix Solutions &amp; DokanXpress<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="12.8s" begin="3.2s" repeatCount="indefinite"/></text><text x="470" y="300" class="role" opacity="0">Building AI agents, SaaS &amp; WooCommerce systems<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="12.8s" begin="6.4s" repeatCount="indefinite"/></text><text x="470" y="300" class="role" opacity="0">From idea to deployment — product included<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="12.8s" begin="9.600000000000001s" repeatCount="indefinite"/></text>
+<text x="470" y="300" class="role" opacity="1">AI, Full-Stack &amp; Product Engineer<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></text>
 <text x="470" y="352" class="meta">I build full-stack solutions that solve real-world problems —</text>
 <text x="470" y="380" class="meta">AI/NLP · SaaS · WordPress/WooCommerce · Blockchain · IoT &amp; Robotics</text>
 <g>
 <rect x="470" y="412" width="196" height="42" rx="21" fill="#0f766e"/><text x="568" y="439" text-anchor="middle" class="pill">Portfolio</text>
 <rect x="682" y="412" width="196" height="42" rx="21" fill="#1d4ed8"/><text x="780" y="439" text-anchor="middle" class="pill">LinkedIn</text>
-<rect x="894" y="412" width="216" height="42" rx="21" fill="#7c3aed"/><text x="1002" y="439" text-anchor="middle" class="pill">● Open to work</text>
+<rect x="894" y="412" width="216" height="42" rx="21" fill="#0e7490"/><text x="1002" y="439" text-anchor="middle" class="pill">● Open to work</text>
 </g>
 </svg>
