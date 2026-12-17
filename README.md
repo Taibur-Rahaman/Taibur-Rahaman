@@ -1,6 +1,8 @@
-<img src="assets/hero-v4.svg" width="100%" alt="Md Taibur Rahaman — AI, Full-Stack & Product Engineer"/>
+<img src="assets/hero-v5.svg" width="100%" alt="Md Taibur Rahaman — AI, Full-Stack & Product Engineer"/>
 
 [Portfolio](https://taibur.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/taiburrahaman/) · [GitHub](https://github.com/Taibur-Rahaman)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=3FB950&width=640&lines=Building+AI+agents+%26+RAG+systems;Shipping+Ticketing+%26+Creator+platforms;WooCommerce+engineering+for+Bangladesh;From+idea+to+deployment" alt="Typing animation"/>
 
 ## About
 
@@ -23,6 +25,16 @@ Co-Founder of **Omix Solutions** and **DokanXpress** (since 2020). I work across
 | [BeePay](https://github.com/Taibur-Rahaman/BeePay--WooCommerce-Bangladesh-Payment-Gateway) | WooCommerce payment gateway for Bangladesh local payment methods | PHP · WooCommerce |
 | [BaigDentPro](https://github.com/Taibur-Rahaman/BaigDentPro-Dental-Clinic-System) | Dental practice management — clinic, doctor, patient, store and subscription workflows | TypeScript · Supabase |
 | [MRI Brain Tumor Detection](https://github.com/Taibur-Rahaman/MRI-Based-Brain-Tumor-Detection) | Brain-tumor detection & segmentation from MRI data | Python · PyTorch · MONAI |
+
+## Highlights
+
+<img src="assets/highlights-v2.svg" width="100%" alt="Highlights"/>
+
+## Project constellation
+
+<img src="assets/constellation-v2.svg" width="100%" alt="Project constellation"/>
+
+<img src="assets/timeline-v2.svg" width="100%" alt="Launch timeline"/>
 
 ## Stack
 
